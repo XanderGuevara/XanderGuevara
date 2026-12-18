@@ -18,9 +18,9 @@
 
 Soy **David Alexander Guevara**, **Ingeniero en Sistemas y Redes Informáticas** por la Universidad Gerardo Barrios (UGB), en El Salvador. Me gradué el **16 de diciembre de 2026**.
 
-También completé la preespecialización universitaria en **Servicios y Soluciones en la Nube (Cloud Computing)**. Mi formación incluye fundamentos de AWS y Microsoft Azure. Además, completé en Academia Kodigo el bootcamp **Desarrollador Web Front End — Powered with AI**, en diciembre de 2026.
+También completé la preespecialización universitaria en **Servicios y Soluciones en la Nube (Cloud Computing)**. Mi formación incluye fundamentos de AWS y Microsoft Azure. Además, completé en Academia Kodigo el bootcamp **Desarrollador Web Front End — Powered with AI**, en diciembre de 2026, donde aprendí **Bootstrap y React**.
 
-Desarrollo sitios web con **HTML5, CSS y Astro**; también tengo conocimientos funcionales de **JavaScript**, Git y GitHub. Cuento con experiencia práctica en soporte técnico, mantenimiento de computadoras y configuración básica de redes. Utilizo herramientas de IA como apoyo para aprender, depurar y mejorar mis proyectos.
+Desarrollo sitios web con **HTML5, CSS, Astro, Bootstrap y React**; también tengo conocimientos funcionales de **JavaScript**, Git y GitHub. Cuento con experiencia práctica en soporte técnico, mantenimiento de computadoras y configuración básica de redes. Utilizo herramientas de IA como apoyo para aprender, depurar y mejorar mis proyectos.
 
 > **Enfoque profesional:** desarrollo web frontend · soporte TI · redes · fundamentos de cloud
 
@@ -31,7 +31,9 @@ Desarrollo sitios web con **HTML5, CSS y Astro**; también tengo conocimientos f
 `HTML5`
 `Astro`
 `CSS3`
+`Bootstrap`
 `JavaScript`
+`React`
 `Git`
 `GitHub`
 `AWS Fundamentals`
@@ -51,7 +53,7 @@ Desarrollo sitios web con **HTML5, CSS y Astro**; también tengo conocimientos f
 
 - **Ingeniería en Sistemas y Redes Informáticas** — Universidad Gerardo Barrios (UGB). Graduado el **16 de diciembre de 2026**.
 - **Preespecialización en Servicios y Soluciones en la Nube (Cloud Computing)** — UGB. Completada; fundamentos de AWS y Microsoft Azure.
-- **Desarrollador Web Front End — Powered with AI** — Academia Kodigo. Completado en **diciembre de 2026**.
+- **Desarrollador Web Front End — Powered with AI** — Academia Kodigo. Completado en **diciembre de 2026**; formación en **Bootstrap y React**.
 
 ## `05 / EXPERIENCIA Y VALORES`
 
