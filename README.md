@@ -1,7 +1,7 @@
 <div align="center">
 
 # DAVID ALEXANDER GUEVARA
-### `SYSTEMS · FRONT END DEVELOPMENT · CLOUD COMPUTING`
+### `SYSTEMS · FRONT END DEVELOPMENT · JUNIOR CLOUD COMPUTING`
 
 **Tecnología con propósito. Soluciones que se construyen y mejoran.**
 
@@ -16,48 +16,52 @@
 
 ## `01 / SOBRE MÍ`
 
-Soy **David Alexander Guevara**, **Ingeniero en Sistemas y Redes Informáticas** por la Universidad Gerardo Barrios (UGB), en El Salvador. Me gradué el **16 de diciembre de 2026**.
+Soy **David Alexander Guevara**, **Ingeniero en Sistemas y Redes Informáticas** por la Universidad Gerardo Barrios (UGB), en El Salvador. Completé la preespecialización universitaria en **Servicios y Soluciones en la Nube**, con fundamentos de AWS y Microsoft Azure. También obtuve el diploma de **Desarrollador Web Front End — Powered with AI** en el bootcamp de Academia Kodigo, donde aprendí Bootstrap y React.
 
-También completé la preespecialización universitaria en **Servicios y Soluciones en la Nube (Cloud Computing)**. Mi formación incluye fundamentos de AWS y Microsoft Azure. Además, completé en Academia Kodigo el bootcamp **Desarrollador Web Front End — Powered with AI**, en diciembre de 2026, donde aprendí **Bootstrap y React**.
+Tengo **21 años de experiencia en facturación nacional y atención mayorista**, y experiencia práctica en soporte técnico, mantenimiento de equipos y configuración básica de redes. Desarrollo proyectos web con Astro y uso herramientas de inteligencia artificial como apoyo para diseño, código y resolución de errores.
 
-Desarrollo sitios web con **HTML5, CSS, Astro, Bootstrap y React**; también tengo conocimientos funcionales de **JavaScript**, Git y GitHub. Cuento con experiencia práctica en soporte técnico, mantenimiento de computadoras y configuración básica de redes. Utilizo herramientas de IA como apoyo para aprender, depurar y mejorar mis proyectos.
-
-> **Enfoque profesional:** desarrollo web frontend · soporte TI · redes · fundamentos de cloud
+> **Enfoque profesional:** desarrollo web Front End junior · soporte TI · redes · fundamentos de Cloud Computing
 
 ## `02 / HERRAMIENTAS Y CONOCIMIENTOS`
 
 <div align="center">
 
-`HTML5`
-`Astro`
+`HTML5 semántico`
 `CSS3`
+`JavaScript — fundamentos`
 `Bootstrap`
-`JavaScript`
 `React`
+`Astro`
 `Git`
 `GitHub`
-`AWS Fundamentals`
-`Microsoft Azure Fundamentals`
+`Visual Studio Code`
+`AWS — fundamentos`
+`Microsoft Azure — fundamentos`
 
 </div>
+
+**Fortaleza principal:** HTML5 semántico. **JavaScript:** variables, funciones, condicionales, eventos y manipulación del DOM. **Soporte TI y redes:** diagnóstico y mantenimiento de equipos, instalación de Windows, resolución de fallas de hardware y software, configuración de routers, switches y redes Wi-Fi.
 
 ## `03 / PROYECTOS DESTACADOS`
 
 | Proyecto | Qué demuestra | Enlaces |
 |---|---|---|
-| **Colegio Crismag** | Sitio educativo desarrollado con Astro, estructura de contenido y páginas institucionales | [Código](https://github.com/Caronte12715/colegio-crismag-astro) · [Sitio](https://colegiocrismag.com) |
-| **PROEMES Landing** | Página de presentación institucional construida con Astro y componentes reutilizables | [Código](https://github.com/XanderGuevara/proemes-landing) |
-| **Portafolio personal** | Presentación de proyectos, experiencia y formación con Astro | [Código](https://github.com/XanderGuevara/david-guevara-portfolio) · [Sitio](https://www.davidguevaradev.me) |
+| **Colegio Crismag** | Sitio educativo desarrollado con Astro, páginas institucionales, noticias en Markdown y formulario de contacto | [Código](https://github.com/Caronte12715/colegio-crismag-astro) · [Sitio](https://colegiocrismag.com) |
+| **PROEMES Landing** | Landing institucional construida con Astro y componentes reutilizables | [Código](https://github.com/XanderGuevara/proemes-landing) |
+| **Portafolio personal** | Proyectos y experiencia presentados con Astro | [Código](https://github.com/XanderGuevara/david-guevara-portfolio) · [Sitio](https://www.davidguevaradev.me) |
 
 ## `04 / FORMACIÓN`
 
-- **Ingeniería en Sistemas y Redes Informáticas** — Universidad Gerardo Barrios (UGB). Graduado el **16 de diciembre de 2026**.
-- **Preespecialización en Servicios y Soluciones en la Nube (Cloud Computing)** — UGB. Completada; fundamentos de AWS y Microsoft Azure.
-- **Desarrollador Web Front End — Powered with AI** — Academia Kodigo. Completado en **diciembre de 2026**; formación en **Bootstrap y React**.
+- **Ingeniería en Sistemas y Redes Informáticas** — Universidad Gerardo Barrios (UGB). Graduado.
+- **Preespecialización en Servicios y Soluciones en la Nube** — UGB. Trabajo de graduación aprobado; fundamentos de AWS y Microsoft Azure.
+- **Bootcamp Desarrollador Web Front End — Powered with AI** — Kodigo, Academia de Tecnología Creativa. Diploma obtenido; formación en Bootstrap y React.
+- **Bachillerato en Electrotecnia** — Instituto Nacional Isidro Menéndez.
 
-## `05 / EXPERIENCIA Y VALORES`
+## `05 / EXPERIENCIA Y OBJETIVO`
 
-Mi trayectoria incluye **21 años en facturación nacional y atención mayorista**, experiencia que fortaleció mi responsabilidad, atención al detalle y trabajo con procesos. Complemento esa base con proyectos tecnológicos, soporte técnico y aprendizaje continuo.
+**Encargado de Facturación Nacional y Atención Mayorista** — Almacén José N. Batarse. 21 años de experiencia en facturación, documentación comercial, atención y seguimiento de pedidos, consultas e incidencias, y apoyo a procesos operativos.
+
+Busco oportunidades en **desarrollo web Front End junior, soporte TI, redes y servicios informáticos**, así como puestos que integren tecnología con operaciones y atención al cliente.
 
 <div align="center">
 
